@@ -73,6 +73,7 @@ export const portfolio = {
       technologies: [
         'Claude Code',
         'Codex',
+        'Antigravity',
         'T3 Code',
         'pi',
         'OpenSpec',
@@ -158,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-11-23',
+    updated: '2026-12-06',
     tiers: [
       {
         id: 'small',
@@ -398,8 +399,8 @@ export const portfolio = {
       {
         model: 'Gemini 4 Neon',
         note: {
-          en: 'High for small, clear edits; check its codebase claims; weak at 3D visuals.',
-          de: 'High für kleine, klare Änderungen; Aussagen zur Codebasis prüfen; schwach bei 3D-Grafik.',
+          en: 'High for small, clear edits; use /goal on long runs; check its codebase claims; weak at 3D visuals.',
+          de: 'High für kleine, klare Änderungen; /goal bei langen Läufen; Aussagen zur Codebasis prüfen; schwach bei 3D-Grafik.',
         },
       },
       {
@@ -845,10 +846,10 @@ export const portfolio = {
       name: 'rstack',
       category: { en: 'AI coding setup', de: 'KI-Entwicklungs-Setup' },
       description: {
-        en: 'My shared skills, model routing rules and cross-model PR review gate for Claude Code, Codex and T3 Code in one public repo.',
-        de: 'Meine gemeinsamen Skills, das Modell-Routing und das Cross-Model-PR-Review-Gate für Claude Code, Codex und T3 Code in einem öffentlichen Repo.',
+        en: 'My shared skills, model routing rules and cross-model PR review gate for Claude Code, Codex, Antigravity and T3 Code in one public repo.',
+        de: 'Meine gemeinsamen Skills, das Modell-Routing und das Cross-Model-PR-Review-Gate für Claude Code, Codex, Antigravity und T3 Code in einem öffentlichen Repo.',
       },
-      technologies: ['Claude Code', 'Codex', 'Markdown', 'JavaScript'],
+      technologies: ['Claude Code', 'Codex', 'Antigravity', 'Markdown', 'JavaScript'],
       url: 'https://github.com/ReynkeDeVos/rstack',
       details: {
         en: 'Includes timestamped model evaluations and a web-modernization audit skill.',
