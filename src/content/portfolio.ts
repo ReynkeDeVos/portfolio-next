@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-06',
+    updated: '2026-12-08',
     tiers: [
       {
         id: 'small',
@@ -357,11 +357,11 @@ export const portfolio = {
       {
         id: 'review',
         task: { en: 'Review code', de: 'Code prüfen' },
-        model: 'GPT-6.2 Astra',
+        model: 'Opus 5.5',
         effort: 'High',
         note: {
-          en: 'Independent cross-family review',
-          de: 'Unabhängige Prüfung durch eine andere Modellfamilie',
+          en: 'Independent cross-family review (Gemini 4 Neon at Extra High for Claude PRs)',
+          de: 'Unabhängige Prüfung durch eine andere Modellfamilie (Gemini 4 Neon auf Extra High für Claude-PRs)',
         },
       },
       {
@@ -399,15 +399,15 @@ export const portfolio = {
       {
         model: 'Gemini 4 Neon',
         note: {
-          en: 'High for small, clear edits; use /goal on long runs; check its codebase claims; weak at 3D visuals.',
-          de: 'High für kleine, klare Änderungen; /goal bei langen Läufen; Aussagen zur Codebasis prüfen; schwach bei 3D-Grafik.',
+          en: 'High for small, clear edits; use /goal on long runs; tell it to push back in review loops; verify codebase claims (and Claude PR reviews at Extra High); weak at 3D visuals.',
+          de: 'High für kleine, klare Änderungen; /goal bei langen Läufen; im Review-Loop zum Gegenhalten anweisen; Codebasis-Aussagen prüfen (auch bei Claude-PR-Reviews auf Extra High); schwach bei 3D-Grafik.',
         },
       },
       {
         model: 'Opus 5.5',
         note: {
-          en: 'Extra High for hairy investigations needing many checks; no Low or Max.',
-          de: 'Extra High für knifflige Untersuchungen mit vielen Prüfungen; kein Low oder Max.',
+          en: 'Reviews Gemini and GPT PRs at High; Extra High for hairy investigations needing many checks; no Low or Max.',
+          de: 'Prüft Gemini- und GPT-PRs auf High; Extra High für knifflige Untersuchungen mit vielen Prüfungen; kein Low oder Max.',
         },
       },
       {
@@ -415,13 +415,6 @@ export const portfolio = {
         note: {
           en: 'Finds the fix or direction while Neon builds; its own edits must pass checks; Extra High only for the hardest problems; no Max.',
           de: 'Findet Lösung oder Richtung, Neon setzt um; eigene Änderungen müssen Checks bestehen; Extra High nur für die schwersten Probleme; kein Max.',
-        },
-      },
-      {
-        model: 'GPT-6.2 Astra',
-        note: {
-          en: 'Review and heavy computer use only; ask for plain-English findings; have Opus restate unclear reports.',
-          de: 'Nur für Reviews und anspruchsvolle Computer-Nutzung; Befunde in klarer Sprache anfordern; unklare Berichte von Opus umformulieren lassen.',
         },
       },
       {
