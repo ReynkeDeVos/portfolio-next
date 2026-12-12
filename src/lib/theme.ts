@@ -105,6 +105,7 @@ async function revealTheme(preference: ThemePreference, from: Element) {
   }
 
   const box = from.getBoundingClientRect();
+
   const frames = cookieRevealFrames(
     box.x + box.width / 2,
     box.y + box.height / 2,
