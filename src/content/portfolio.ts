@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-08',
+    updated: '2026-12-12',
     tiers: [
       {
         id: 'small',
@@ -325,33 +325,23 @@ export const portfolio = {
     ],
     items: [
       {
-        id: 'investigate',
-        task: { en: 'Investigate & debug', de: 'Untersuchen & debuggen' },
-        model: 'Opus 5.5',
+        id: 'build',
+        task: { en: 'Plan & build', de: 'Planen & entwickeln' },
+        model: 'GPT-6.3 Astra',
         effort: 'High',
         note: {
-          en: 'Root causes, regressions, repros and architecture',
-          de: 'Fehlerursachen, Regressionen, Reproduktionen und Architektur',
+          en: 'Debugging, design, implementation and writing',
+          de: 'Fehlersuche, Design, Umsetzung und Texte',
         },
       },
       {
-        id: 'build',
-        task: { en: 'Build & implement', de: 'Entwickeln & umsetzen' },
+        id: 'optimize',
+        task: { en: 'Optimize & simplify', de: 'Optimieren & vereinfachen' },
         model: 'Gemini 4 Neon',
         effort: 'Extra High',
         note: {
-          en: 'Features, refactors, migrations, long ports and performance work',
-          de: 'Features, Refactorings, Migrationen, langwierige Portierungen und Performance-Arbeit',
-        },
-      },
-      {
-        id: 'write',
-        task: { en: 'Write for people', de: 'Für Menschen schreiben' },
-        model: 'Gemini 4 Neon',
-        effort: 'High',
-        note: {
-          en: 'Plans, proposals and feature write-ups a person will read',
-          de: 'Pläne, Vorschläge und Feature-Beschreibungen, die Menschen lesen',
+          en: 'Speed up slow paths and shrink large codebases',
+          de: 'Engpässe beseitigen und große Codebasen verkleinern',
         },
       },
       {
@@ -360,18 +350,8 @@ export const portfolio = {
         model: 'Opus 5.5',
         effort: 'High',
         note: {
-          en: 'Independent cross-family review (Gemini 4 Neon at Extra High for Claude PRs)',
-          de: 'Unabhängige Prüfung durch eine andere Modellfamilie (Gemini 4 Neon auf Extra High für Claude-PRs)',
-        },
-      },
-      {
-        id: 'design',
-        task: { en: 'Explore visual design', de: 'Visuelles Design erkunden' },
-        model: 'Fable 5.2',
-        effort: 'High',
-        note: {
-          en: 'Fresh visual directions, graphics and unique visualizers',
-          de: 'Neue visuelle Richtungen, Grafiken und eigenständige Visualisierungen',
+          en: 'Opus reviews GPT and Gemini PRs. Neon reviews Claude PRs at Extra High.',
+          de: 'Opus prüft PRs von GPT und Gemini. Neon prüft Claude-PRs auf Extra High.',
         },
       },
       {
@@ -380,8 +360,8 @@ export const portfolio = {
         model: 'Fable 5.2',
         effort: 'High',
         note: {
-          en: 'Stuck runs, calls no check can settle, and whether circling work is good enough to ship',
-          de: 'Festgefahrene Läufe, Fragen ohne prüfbare Antwort und ob kreisende Arbeit gut genug zum Ausliefern ist',
+          en: 'A second opinion when I keep circling the same decision',
+          de: 'Eine zweite Meinung, wenn ich mich im Kreis drehe',
         },
       },
       {
@@ -390,38 +370,24 @@ export const portfolio = {
         model: 'Haiku 5.5',
         effort: 'Medium',
         note: {
-          en: 'Classify or pattern-match across many files or a large data set',
-          de: 'Viele Dateien oder große Datenmengen klassifizieren oder nach Mustern durchsuchen',
+          en: 'Classify files and spot patterns in large datasets',
+          de: 'Dateien einordnen und Muster in großen Datenmengen erkennen',
         },
       },
     ],
     modelNotes: [
       {
+        model: 'GPT-6.3 Astra',
+        note: {
+          en: 'I use Persistent for autonomous work with a fixed time budget.',
+          de: 'Für autonome Aufgaben mit festem Zeitbudget nutze ich Persistent.',
+        },
+      },
+      {
         model: 'Gemini 4 Neon',
         note: {
-          en: 'High for small, clear edits; use /goal on long runs; tell it to push back in review loops; verify codebase claims (and Claude PR reviews at Extra High); weak at 3D visuals.',
-          de: 'High für kleine, klare Änderungen; /goal bei langen Läufen; im Review-Loop zum Gegenhalten anweisen; Codebasis-Aussagen prüfen (auch bei Claude-PR-Reviews auf Extra High); schwach bei 3D-Grafik.',
-        },
-      },
-      {
-        model: 'Opus 5.5',
-        note: {
-          en: 'Reviews Gemini and GPT PRs at High; Extra High for hairy investigations needing many checks; no Low or Max.',
-          de: 'Prüft Gemini- und GPT-PRs auf High; Extra High für knifflige Untersuchungen mit vielen Prüfungen; kein Low oder Max.',
-        },
-      },
-      {
-        model: 'Fable 5.2',
-        note: {
-          en: 'Finds the fix or direction while Neon builds; its own edits must pass checks; Extra High only for the hardest problems; no Max.',
-          de: 'Findet Lösung oder Richtung, Neon setzt um; eigene Änderungen müssen Checks bestehen; Extra High nur für die schwersten Probleme; kein Max.',
-        },
-      },
-      {
-        model: 'Haiku 5.5',
-        note: {
-          en: 'Reasoning on; reads and labels, never writes code.',
-          de: 'Mit Reasoning; liest und ordnet zu, schreibt nie Code.',
+          en: 'For long runs I use /goal with a benchmark and a stopping point.',
+          de: 'Für lange Läufe nutze ich /goal mit Benchmark und Abbruchkriterium.',
         },
       },
     ],
