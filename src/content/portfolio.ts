@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-12',
+    updated: '2026-12-13',
     tiers: [
       {
         id: 'small',
@@ -330,8 +330,8 @@ export const portfolio = {
         model: 'GPT-6.3 Astra',
         effort: 'High',
         note: {
-          en: 'Debugging, design, implementation and writing',
-          de: 'Fehlersuche, Design, Umsetzung und Texte',
+          en: 'Debugging, design, implementation and product planning',
+          de: 'Fehlersuche, Design, Umsetzung und Produktplanung',
         },
       },
       {
@@ -379,15 +379,15 @@ export const portfolio = {
       {
         model: 'GPT-6.3 Astra',
         note: {
-          en: 'I use Persistent for autonomous work with a fixed time budget.',
-          de: 'Für autonome Aufgaben mit festem Zeitbudget nutze ich Persistent.',
+          en: 'I coordinate agents on High and use Persistent for autonomous tasks with a deadline.',
+          de: 'Ich koordiniere Agenten auf High. Für autonome Aufgaben mit fester Frist nutze ich Persistent.',
         },
       },
       {
         model: 'Gemini 4 Neon',
         note: {
-          en: 'For long runs I use /goal with a benchmark and a stopping point.',
-          de: 'Für lange Läufe nutze ich /goal mit Benchmark und Abbruchkriterium.',
+          en: 'I write skills and technical docs on High. For long optimizations I use /goal with a benchmark and a stopping point.',
+          de: 'Skills und technische Doku schreibe ich auf High. Für längere Optimierungen nutze ich /goal mit Benchmark und Abbruchkriterium.',
         },
       },
     ],
