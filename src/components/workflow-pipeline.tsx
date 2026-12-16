@@ -97,7 +97,7 @@ function StageRow({
 let selectedTierId: WorkflowTierId | null = null;
 
 // Interactive risk-tiered AI workflow visualizer. Starts on High risk so
-// spec-driven planning, reviewer councils and open-code-review are visible on
+// spec-driven planning, independent reviews and open-code-review are visible on
 // first glance, while smaller tiers show how ceremony scales down.
 function WorkflowPipeline({ locale }: { locale: Locale }) {
   const t = uiText[locale].aiPipeline;

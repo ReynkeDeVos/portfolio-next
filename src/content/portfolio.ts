@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-13',
+    updated: '2026-12-16',
     tiers: [
       {
         id: 'small',
@@ -194,8 +194,8 @@ export const portfolio = {
             title: { en: 'Review gate', de: 'Review-Gate' },
             status: { en: 'Self-check', de: 'Selbstcheck' },
             summary: {
-              en: 'Read the diff carefully; no separate reviewer council needed.',
-              de: 'Diff aufmerksam lesen; kein eigenes Review-Council nötig.',
+              en: 'Check the diff and verify the change directly.',
+              de: 'Diff selbst prüfen und die Änderung testen.',
             },
             emphasis: 'quiet',
           },
@@ -243,10 +243,10 @@ export const portfolio = {
           {
             id: 'review',
             title: { en: 'Review gate', de: 'Review-Gate' },
-            status: { en: 'Reviewer council', de: 'Review-Council' },
+            status: { en: 'Independent review', de: 'Unabhängiges Review' },
             summary: {
-              en: 'Independent models from another family review the diff for blind spots.',
-              de: 'Modelle einer anderen Familie prüfen den Diff auf blinde Flecken.',
+              en: 'A model from another family checks the diff and cites evidence for each finding.',
+              de: 'Ein Modell aus einer anderen Familie prüft den Diff und belegt jeden Befund.',
             },
             emphasis: 'review',
           },
@@ -255,8 +255,8 @@ export const portfolio = {
             title: { en: 'Ship', de: 'Ausliefern' },
             status: { en: 'Confidence gate', de: 'Vertrauens-Gate' },
             summary: {
-              en: 'Merge once author and reviewer council both report high confidence.',
-              de: 'Merge erst, wenn Umsetzung und Council gemeinsam grünes Licht geben.',
+              en: 'Merge once the author and reviewer both have high confidence in the change.',
+              de: 'Erst mergen, wenn Autor und Reviewer von der Änderung überzeugt sind.',
             },
             emphasis: 'primary',
           },
@@ -297,10 +297,10 @@ export const portfolio = {
           {
             id: 'review',
             title: { en: 'Review gate', de: 'Review-Gate' },
-            status: { en: 'Council + OCR', de: 'Council + OCR' },
+            status: { en: 'Review + OCR', de: 'Review + OCR' },
             summary: {
-              en: 'Cross-family reviewer council plus alibaba/open-code-review line audits.',
-              de: 'Cross-Model-Council plus alibaba/open-code-review für Zeilen-Audits.',
+              en: 'A model from another family reviews the diff. Open Code Review checks individual lines.',
+              de: 'Ein Modell aus einer anderen Familie prüft den Diff. Open Code Review prüft einzelne Zeilen.',
             },
             emphasis: 'review',
           },
@@ -336,22 +336,22 @@ export const portfolio = {
       },
       {
         id: 'optimize',
-        task: { en: 'Optimize & simplify', de: 'Optimieren & vereinfachen' },
+        task: { en: 'Optimize & review', de: 'Optimieren & prüfen' },
         model: 'Gemini 4 Neon',
         effort: 'Extra High',
         note: {
-          en: 'Speed up slow paths and shrink large codebases',
-          de: 'Engpässe beseitigen und große Codebasen verkleinern',
+          en: 'Speed up slow paths, shrink codebases and review GPT and Claude PRs',
+          de: 'Engpässe beseitigen, Code reduzieren und PRs von GPT und Claude prüfen',
         },
       },
       {
-        id: 'review',
-        task: { en: 'Review code', de: 'Code prüfen' },
+        id: 'implement',
+        task: { en: 'Multi-stage builds', de: 'Umsetzung in Etappen' },
         model: 'Opus 5.5',
         effort: 'High',
         note: {
-          en: 'Opus reviews GPT and Gemini PRs. Neon reviews Claude PRs at Extra High.',
-          de: 'Opus prüft PRs von GPT und Gemini. Neon prüft Claude-PRs auf Extra High.',
+          en: 'Tackle complex migrations and rewrites with a test at each milestone',
+          de: 'Große Migrationen und Umbauten schrittweise umsetzen und testen',
         },
       },
       {
@@ -365,13 +365,13 @@ export const portfolio = {
         },
       },
       {
-        id: 'bulk',
-        task: { en: 'Bulk analysis', de: 'Massenanalyse' },
-        model: 'Haiku 5.5',
-        effort: 'Medium',
+        id: 'titles',
+        task: { en: 'Name threads', de: 'Threads benennen' },
+        model: 'Sonnet 5.5',
+        effort: 'Low',
         note: {
-          en: 'Classify files and spot patterns in large datasets',
-          de: 'Dateien einordnen und Muster in großen Datenmengen erkennen',
+          en: 'Generate a short title from the opening message',
+          de: 'Aus der ersten Nachricht einen kurzen Titel erstellen',
         },
       },
     ],
@@ -379,8 +379,8 @@ export const portfolio = {
       {
         model: 'GPT-6.3 Astra',
         note: {
-          en: 'I coordinate agents on High and use Persistent for autonomous tasks with a deadline.',
-          de: 'Ich koordiniere Agenten auf High. Für autonome Aufgaben mit fester Frist nutze ich Persistent.',
+          en: 'I coordinate agents on High. I reserve Persistent for sustained work with a time limit, such as monitoring a render queue.',
+          de: 'Ich koordiniere Agenten auf High. Persistent nutze ich nur für Daueraufgaben mit Zeitlimit, etwa um Renderjobs zu überwachen.',
         },
       },
       {
@@ -388,6 +388,13 @@ export const portfolio = {
         note: {
           en: 'I write skills and technical docs on High. For long optimizations I use /goal with a benchmark and a stopping point.',
           de: 'Skills und technische Doku schreibe ich auf High. Für längere Optimierungen nutze ich /goal mit Benchmark und Abbruchkriterium.',
+        },
+      },
+      {
+        model: 'Opus 5.5',
+        note: {
+          en: 'Opus reviews Gemini PRs and steps in for GPT reviews when Neon is unavailable. I also use it to write scripts for bulk analysis.',
+          de: 'Opus prüft PRs von Gemini und springt bei GPT-Reviews ein, wenn Neon ausfällt. Außerdem lasse ich Opus Skripte für große Datenmengen schreiben.',
         },
       },
     ],
