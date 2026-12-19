@@ -514,10 +514,10 @@ export const portfolio = {
       {
         id: 'tooling',
         topic: { en: 'Code quality', de: 'Codequalität' },
-        technologies: ['TypeScript 7', 'Oxlint', 'Oxfmt', 'Fallow'],
+        technologies: ['TypeScript 7', 'tsrs 7.1.0', 'Oxlint', 'Oxfmt', 'Fallow'],
         description: {
-          en: 'TypeScript 7’s Go compiler powers type-aware Oxlint checks (including anti-slop rules). Oxfmt formats, and Fallow flags dead code, unused exports and duplicates.',
-          de: 'Der Go-Compiler von TypeScript 7 treibt typbasierte Oxlint-Prüfungen samt Anti-Slop-Regeln an. Oxfmt formatiert, Fallow findet toten Code und ungenutzte Exporte.',
+          en: 'tsrs, a Rust port of the TypeScript compiler, checks the whole project and supplies type information to Oxlint. Oxlint also runs custom anti-slop rules. Oxfmt formats the code. Fallow flags dead code, unused exports and duplicates.',
+          de: 'tsrs, die Rust-Portierung des TypeScript-Compilers, prüft das gesamte Projekt und liefert Oxlint die Typinformationen. Oxlint prüft auch eigene Anti-Slop-Regeln. Oxfmt formatiert den Code. Fallow findet toten Code, ungenutzte Exporte und Duplikate.',
         },
       },
       {
@@ -563,6 +563,7 @@ export const portfolio = {
       { name: 'Node.js', url: 'https://nodejs.org/' },
       { name: 'aube', url: 'https://aube.sh/' },
       { name: 'TypeScript 7', url: 'https://www.typescriptlang.org/' },
+      { name: 'tsrs 7.1.0', url: 'https://github.com/oxc-project/tsrs' },
       { name: 'Oxlint', url: 'https://oxc.rs/' },
       { name: 'Oxfmt', url: 'https://oxc.rs/' },
       { name: 'Fallow', url: 'https://fallow.tools/' },
@@ -883,7 +884,7 @@ export const portfolio = {
         en: 'A Markdown viewer that keeps my teaching notes and code examples on my screen while I share the editor with the class.',
         de: 'Ein Markdown-Viewer für meine Notizen und Codebeispiele. Sie bleiben auf meinem Bildschirm, während ich den Editor mit dem Kurs teile.',
       },
-      technologies: ['C++', 'Qt 6', 'QML', 'Python'],
+      technologies: ['C++', 'Qt 6', 'QML'],
       url: 'https://github.com/ReynkeDeVos/teleprompter',
       details: {
         en: 'Jump between chapters, hide the toolbar in Zen mode and read code blocks in VS Code colors.',
