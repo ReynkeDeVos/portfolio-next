@@ -516,8 +516,8 @@ export const portfolio = {
         topic: { en: 'Code quality', de: 'Codequalität' },
         technologies: ['TypeScript 7', 'tsrs 7.1.0', 'Oxlint', 'Oxfmt', 'Fallow'],
         description: {
-          en: 'tsrs, a Rust port of the TypeScript compiler, checks the whole project and supplies type information to Oxlint. Oxlint also runs custom anti-slop rules. Oxfmt formats the code. Fallow flags dead code, unused exports and duplicates.',
-          de: 'tsrs, die Rust-Portierung des TypeScript-Compilers, prüft das gesamte Projekt und liefert Oxlint die Typinformationen. Oxlint prüft auch eigene Anti-Slop-Regeln. Oxfmt formatiert den Code. Fallow findet toten Code, ungenutzte Exporte und Duplikate.',
+          en: 'tsrs checks the whole TypeScript project in Rust. Oxlint uses its type information and runs custom anti-slop rules. Oxfmt formats the code. Fallow flags dead code, unused exports and duplicates.',
+          de: 'Der in Rust geschriebene TypeScript-Compiler tsrs prüft das gesamte Projekt. Oxlint nutzt die Typinformationen und wendet eigene Anti-Slop-Regeln an. Oxfmt formatiert den Code. Fallow findet toten Code, ungenutzte Exporte und Duplikate.',
         },
       },
       {
@@ -541,7 +541,7 @@ export const portfolio = {
       {
         id: 'hosting',
         topic: { en: 'Deployment', de: 'Deployment' },
-        technologies: ['Cloudflare Workers', 'Wrangler'],
+        technologies: ['Cloudflare Workers', 'Cloudflare CLI'],
         description: {
           en: 'Deployed straight from main to Cloudflare Workers, TanStack Start’s official hosting partner.',
           de: 'Direkt von main auf Cloudflare Workers bereitgestellt, dem offiziellen Hosting-Partner von TanStack Start.',
@@ -573,7 +573,7 @@ export const portfolio = {
       { name: 'GitHub Actions', url: 'https://github.com/features/actions' },
       { name: 'Playwright', url: 'https://playwright.dev/' },
       { name: 'Cloudflare Workers', url: 'https://www.cloudflare.com/products/workers/' },
-      { name: 'Wrangler', url: 'https://github.com/cloudflare/workers-sdk' },
+      { name: 'Cloudflare CLI', url: 'https://developers.cloudflare.com/cf/' },
     ],
   },
   teaching: [
