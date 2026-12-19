@@ -1,6 +1,7 @@
 node_modules/
 dist/
 .wrangler/
+.cloudflare/
 # Local secrets; this repo is public
 .env*
 .dev.vars*

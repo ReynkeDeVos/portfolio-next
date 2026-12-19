@@ -11,7 +11,7 @@ export default defineConfig({
   build: { assetsInlineLimit: (file) => (file.endsWith('.woff2') ? false : undefined) },
   resolve: { tsconfigPaths: true },
   plugins: [
-    cloudflare({ viteEnvironment: { name: 'ssr' } }),
+    cloudflare(),
     tanstackStart({
       router: { codeSplittingOptions: { defaultBehavior: [] } },
       prerender: { enabled: true },
