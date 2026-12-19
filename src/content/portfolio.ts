@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-16',
+    updated: '2026-12-19',
     tiers: [
       {
         id: 'small',
@@ -379,15 +379,15 @@ export const portfolio = {
       {
         model: 'GPT-6.3 Astra',
         note: {
-          en: 'I coordinate agents on High. I reserve Persistent for sustained work with a time limit, such as monitoring a render queue.',
-          de: 'Ich koordiniere Agenten auf High. Persistent nutze ich nur für Daueraufgaben mit Zeitlimit, etwa um Renderjobs zu überwachen.',
+          en: 'I usually coordinate agents on High. To monitor a render queue for an hour, for example, I plan on High and switch to Persistent.',
+          de: 'Meist koordiniere ich Agenten auf High. Soll Astra etwa eine Stunde lang Renderjobs überwachen, plane ich auf High und wechsle dann zu Persistent.',
         },
       },
       {
         model: 'Gemini 4 Neon',
         note: {
-          en: 'I write skills and technical docs on High. For long optimizations I use /goal with a benchmark and a stopping point.',
-          de: 'Skills und technische Doku schreibe ich auf High. Für längere Optimierungen nutze ich /goal mit Benchmark und Abbruchkriterium.',
+          en: 'I use High for skills and technical docs. On Extra High, Neon leads the search for bottlenecks. For longer runs I give /goal a benchmark and a stopping point.',
+          de: 'Für Skills und technische Doku nutze ich High. Auf Extra High leitet Neon die Suche nach Engpässen. Für längere Läufe nutze ich /goal mit Benchmark und Abbruchkriterium.',
         },
       },
       {
@@ -403,8 +403,8 @@ export const portfolio = {
         id: 'harness',
         title: { en: 'Orchestration', de: 'Orchestrierung' },
         description: {
-          en: 'Parallel sessions in T3 Code, custom harnesses in pi, Grok Bot and remote reach via Tailscale.',
-          de: 'Parallele Sessions in T3 Code, eigene Harnesses in pi, Grok Bot und Remote-Zugriff über Tailscale.',
+          en: 'I use swarms in T3 Code when agents can find and test improvements independently. I pick the same model family to coordinate and implement the changes.',
+          de: 'In T3 Code nutze ich Agentenschwärme, wenn die Agenten unabhängig voneinander Verbesserungen finden und testen können. Für Koordination und Umsetzung wähle ich dieselbe Modellfamilie.',
         },
         links: [
           { name: 'T3 Code', url: 'https://t3.codes/' },
@@ -430,8 +430,8 @@ export const portfolio = {
         id: 'engineering-skills',
         title: { en: 'Review & quality', de: 'Review & Qualität' },
         description: {
-          en: 'Cross-model PR checks, line-level risk audits and my shared rstack rules.',
-          de: 'Cross-Model-Reviews, Risiko-Audits auf Zeilenebene und meine rstack-Regeln.',
+          en: 'I weigh user benefit and release risk separately for each PR. A small speedup on every search can matter more than a big one on a rare export.',
+          de: 'Für jeden PR bewerte ich Nutzen und Risiko getrennt. Ein kleiner Zeitgewinn bei jeder Suche kann mehr zählen als ein großer bei einem seltenen Export.',
         },
         links: [
           { name: 'open-code-review', url: 'https://github.com/alibaba/open-code-review' },
@@ -812,14 +812,14 @@ export const portfolio = {
       name: 'rstack',
       category: { en: 'AI coding setup', de: 'KI-Entwicklungs-Setup' },
       description: {
-        en: 'My shared skills, model routing rules and cross-model PR review gate for Claude Code, Codex, Antigravity and T3 Code in one public repo.',
-        de: 'Meine gemeinsamen Skills, das Modell-Routing und das Cross-Model-PR-Review-Gate für Claude Code, Codex, Antigravity und T3 Code in einem öffentlichen Repo.',
+        en: 'My skills for Claude Code, Codex, Antigravity and T3 Code. I choose models by task and use a different model family for independent code reviews.',
+        de: 'Meine Skills für Claude Code, Codex, Antigravity und T3 Code. Ich wähle Modelle je nach Aufgabe und nutze für unabhängige Code-Reviews eine andere Modellfamilie.',
       },
       technologies: ['Claude Code', 'Codex', 'Antigravity', 'Markdown', 'JavaScript'],
       url: 'https://github.com/ReynkeDeVos/rstack',
       details: {
-        en: 'Includes timestamped model evaluations and a web-modernization audit skill.',
-        de: 'Mit datierten Modell-Bewertungen und einem Web-Modernisierungs-Skill.',
+        en: 'Covers when to split work across agents and how to prioritize pull requests by user benefit and risk.',
+        de: 'Zeigt, wann ich Arbeit auf mehrere Agenten verteile und wie ich Pull Requests nach Nutzen und Risiko priorisiere.',
       },
     },
     {
