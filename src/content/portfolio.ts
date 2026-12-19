@@ -728,10 +728,29 @@ export const portfolio = {
   ],
   // Display order is set here, not by catalog order.
   selectedWork: {
-    featured: ['project-formatter', 'flights', 'reputation-assistant'],
-    supporting: ['omarchy-stats', 'rstack', 'scoundrel-tui', 'portfolio'],
+    featured: ['razorforge', 'rstack', 'reputation-assistant'],
+    supporting: ['portfolio', 'teleprompter', 'elder-gym-bro'],
   },
   projects: [
+    {
+      id: 'razorforge',
+      name: 'RazorForge',
+      category: { en: 'Code formatter', de: 'Code-Formatter' },
+      description: {
+        en: 'Formats markup and C# together in Blazor components. The same line wrapping rules apply to methods in Razor blocks and .cs files.',
+        de: 'Formatiert Markup und C# in Blazor-Komponenten gemeinsam. Für eine Methode gelten im Razor-Block dieselben Umbruchregeln wie in einer .cs-Datei.',
+      },
+      technologies: ['Rust', 'Tree-sitter', 'C#', 'Razor', 'Blazor'],
+      url: 'https://github.com/ReynkeDeVos/razorforge',
+      details: {
+        en: 'Runs on save or in CI without loading a .NET solution. Also supports MSBuild and web files.',
+        de: 'Läuft beim Speichern oder in der CI, ohne eine .NET-Solution zu laden. Unterstützt auch MSBuild- und Webdateien.',
+      },
+      engineering: {
+        en: 'RazorForge parses C# and Razor with Tree-sitter, then checks formatted C# for syntax errors and changes to the token sequence.',
+        de: 'RazorForge parst C# und Razor mit Tree-sitter und prüft nach dem Formatieren, ob die C#-Syntax gültig und die Tokenfolge unverändert ist.',
+      },
+    },
     {
       id: 'project-formatter',
       name: 'Project Formatter',
@@ -812,14 +831,18 @@ export const portfolio = {
       name: 'rstack',
       category: { en: 'AI coding setup', de: 'KI-Entwicklungs-Setup' },
       description: {
-        en: 'My skills for Claude Code, Codex, Antigravity and T3 Code. I choose models by task and use a different model family for independent code reviews.',
-        de: 'Meine Skills für Claude Code, Codex, Antigravity und T3 Code. Ich wähle Modelle je nach Aufgabe und nutze für unabhängige Code-Reviews eine andere Modellfamilie.',
+        en: 'My skills for Codex, Claude Code and Antigravity help me resume past work and prioritize pull requests by user benefit and risk.',
+        de: 'Meine Skills für Codex, Claude Code und Antigravity helfen mir, frühere Aufgaben wieder aufzugreifen und Pull Requests nach Nutzen und Risiko zu priorisieren.',
       },
       technologies: ['Claude Code', 'Codex', 'Antigravity', 'Markdown', 'JavaScript'],
       url: 'https://github.com/ReynkeDeVos/rstack',
       details: {
-        en: 'Covers when to split work across agents and how to prioritize pull requests by user benefit and risk.',
-        de: 'Zeigt, wann ich Arbeit auf mehrere Agenten verteile und wie ich Pull Requests nach Nutzen und Risiko priorisiere.',
+        en: 'In T3 Code I split work across agents when they can test their changes independently.',
+        de: 'In T3 Code verteile ich Aufgaben auf mehrere Agenten, wenn sie ihre Änderungen unabhängig voneinander testen können.',
+      },
+      engineering: {
+        en: 'The ai-workflow skill pairs each task with a model and reasoning level, then assigns the code review to a different model family.',
+        de: 'Der Skill ai-workflow legt je nach Aufgabe Modell und Denktiefe fest. Das Code-Review übernimmt ein Modell aus einer anderen Familie.',
       },
     },
     {
@@ -850,6 +873,36 @@ export const portfolio = {
       details: {
         en: 'Full stack breakdown sits at the bottom of Workflow.',
         de: 'Der komplette Stack steht ganz unten im Tab Workflow.',
+      },
+    },
+    {
+      id: 'teleprompter',
+      name: 'Teleprompter',
+      category: { en: 'Live coding on Omarchy', de: 'Live-Coding auf Omarchy' },
+      description: {
+        en: 'A Markdown viewer that keeps my teaching notes and code examples on my screen while I share the editor with the class.',
+        de: 'Ein Markdown-Viewer für meine Notizen und Codebeispiele. Sie bleiben auf meinem Bildschirm, während ich den Editor mit dem Kurs teile.',
+      },
+      technologies: ['C++', 'Qt 6', 'QML', 'Python'],
+      url: 'https://github.com/ReynkeDeVos/teleprompter',
+      details: {
+        en: 'Jump between chapters, hide the toolbar in Zen mode and read code blocks in VS Code colors.',
+        de: 'Mit Kapitelsprüngen, ausblendbarer Werkzeugleiste im Zen-Modus und Codeblöcken in VS-Code-Farben.',
+      },
+    },
+    {
+      id: 'elder-gym-bro',
+      name: 'Elder Gym Bro App',
+      category: { en: 'Bootcamp final project', de: 'Bootcamp-Abschlussprojekt' },
+      description: {
+        en: 'A Cthulhu-themed workout app for planning training sessions, tracking progress and unlocking achievements.',
+        de: 'Eine Fitness-App im Stil des Cthulhu-Mythos. Du planst dein Training, verfolgst deine Fortschritte und schaltest Erfolge frei.',
+      },
+      technologies: ['React', 'Node.js', 'Express', 'MongoDB'],
+      url: 'https://github.com/ReynkeDeVos/ElderGymBroApp',
+      details: {
+        en: 'Built with Michal, Sebastian and Alex. The link opens my fork of our team repository.',
+        de: 'Gemeinsam mit Michal, Sebastian und Alex entwickelt. Der Link führt zu meinem Fork unseres Team-Repos.',
       },
     },
   ],
