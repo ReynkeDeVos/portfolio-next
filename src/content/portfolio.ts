@@ -380,7 +380,7 @@ export const portfolio = {
         model: 'Opus 5.6',
         note: {
           en: 'Opus also coordinates my agents and reviews Gemini PRs. Large migrations get a deadline and a test at each milestone. I switch to Extra High when there is a lot to check.',
-          de: 'Opus koordiniert auch meine Agenten und prüft PRs von Gemini. Große Migrationen bekommen eine Frist und einen Test pro Etappe. Gibt es viel zu prüfen, wechsle ich auf Extra High.',
+          de: 'Opus koordiniert auch meine Agenten und prüft PRs von Gemini. Große Migrationen bekommen eine Frist und einen Test pro Etappe. Sind viele Checks nötig, wechsle ich auf Extra High.',
         },
       },
       {
@@ -394,7 +394,7 @@ export const portfolio = {
         model: 'Gemini 4 Neon',
         note: {
           en: 'I use High for skills and technical docs. For longer runs I give /goal a target and a stopping point.',
-          de: 'Für Skills und technische Doku nutze ich High. Für längere Läufe nutze ich /goal mit Ziel und Abbruchkriterium.',
+          de: 'Für Skills und technische Doku nutze ich High. Bei längeren Läufen gebe ich /goal ein Ziel und ein Abbruchkriterium mit.',
         },
       },
     ],
