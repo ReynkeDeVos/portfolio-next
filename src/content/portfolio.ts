@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-19',
+    updated: '2026-12-22',
     tiers: [
       {
         id: 'small',
@@ -326,32 +326,32 @@ export const portfolio = {
     items: [
       {
         id: 'build',
-        task: { en: 'Plan & build', de: 'Planen & entwickeln' },
+        task: { en: 'Build & optimize', de: 'Entwickeln & optimieren' },
+        model: 'Opus 5.6',
+        effort: 'High',
+        note: {
+          en: 'Debugging, features, large migrations and performance',
+          de: 'Fehlersuche, Features, große Migrationen und Performance',
+        },
+      },
+      {
+        id: 'design',
+        task: { en: 'Plan & design', de: 'Planen & gestalten' },
         model: 'GPT-6.3 Astra',
         effort: 'High',
         note: {
-          en: 'Debugging, design, implementation and product planning',
-          de: 'Fehlersuche, Design, Umsetzung und Produktplanung',
+          en: 'Product plans, copy, interfaces, animation and 3D',
+          de: 'Produktplanung, Texte, Oberflächen, Animation und 3D',
         },
       },
       {
-        id: 'optimize',
-        task: { en: 'Optimize & review', de: 'Optimieren & prüfen' },
+        id: 'review',
+        task: { en: 'Review & simplify', de: 'Prüfen & vereinfachen' },
         model: 'Gemini 4 Neon',
         effort: 'Extra High',
         note: {
-          en: 'Speed up slow paths, shrink codebases and review GPT and Claude PRs',
-          de: 'Engpässe beseitigen, Code reduzieren und PRs von GPT und Claude prüfen',
-        },
-      },
-      {
-        id: 'implement',
-        task: { en: 'Multi-stage builds', de: 'Umsetzung in Etappen' },
-        model: 'Opus 5.5',
-        effort: 'High',
-        note: {
-          en: 'Tackle complex migrations and rewrites with a test at each milestone',
-          de: 'Große Migrationen und Umbauten schrittweise umsetzen und testen',
+          en: 'Review GPT and Claude PRs and shrink large codebases',
+          de: 'PRs von GPT und Claude prüfen und große Codebasen verkleinern',
         },
       },
       {
@@ -367,7 +367,7 @@ export const portfolio = {
       {
         id: 'titles',
         task: { en: 'Name threads', de: 'Threads benennen' },
-        model: 'Sonnet 5.5',
+        model: 'Sonnet 5.6',
         effort: 'Low',
         note: {
           en: 'Generate a short title from the opening message',
@@ -377,24 +377,24 @@ export const portfolio = {
     ],
     modelNotes: [
       {
+        model: 'Opus 5.6',
+        note: {
+          en: 'Opus also coordinates my agents and reviews Gemini PRs. Large migrations get a deadline and a test at each milestone. I switch to Extra High when there is a lot to check.',
+          de: 'Opus koordiniert auch meine Agenten und prüft PRs von Gemini. Große Migrationen bekommen eine Frist und einen Test pro Etappe. Gibt es viel zu prüfen, wechsle ich auf Extra High.',
+        },
+      },
+      {
         model: 'GPT-6.3 Astra',
         note: {
-          en: 'I usually coordinate agents on High. To monitor a render queue for an hour, for example, I plan on High and switch to Persistent.',
-          de: 'Meist koordiniere ich Agenten auf High. Soll Astra etwa eine Stunde lang Renderjobs überwachen, plane ich auf High und wechsle dann zu Persistent.',
+          en: 'Astra also operates the browser and reviews Claude PRs when Neon is unavailable. To monitor a render queue for an hour, for example, I plan on High and switch to Persistent.',
+          de: 'Astra bedient auch den Browser und prüft PRs von Claude, wenn Neon ausfällt. Soll Astra etwa eine Stunde lang Renderjobs überwachen, plane ich auf High und wechsle dann zu Persistent.',
         },
       },
       {
         model: 'Gemini 4 Neon',
         note: {
-          en: 'I use High for skills and technical docs. On Extra High, Neon leads the search for bottlenecks. For longer runs I give /goal a benchmark and a stopping point.',
-          de: 'Für Skills und technische Doku nutze ich High. Auf Extra High leitet Neon die Suche nach Engpässen. Für längere Läufe nutze ich /goal mit Benchmark und Abbruchkriterium.',
-        },
-      },
-      {
-        model: 'Opus 5.5',
-        note: {
-          en: 'Opus reviews Gemini PRs and steps in for GPT reviews when Neon is unavailable. I also use it to write scripts for bulk analysis.',
-          de: 'Opus prüft PRs von Gemini und springt bei GPT-Reviews ein, wenn Neon ausfällt. Außerdem lasse ich Opus Skripte für große Datenmengen schreiben.',
+          en: 'I use High for skills and technical docs. For longer runs I give /goal a target and a stopping point.',
+          de: 'Für Skills und technische Doku nutze ich High. Für längere Läufe nutze ich /goal mit Ziel und Abbruchkriterium.',
         },
       },
     ],
