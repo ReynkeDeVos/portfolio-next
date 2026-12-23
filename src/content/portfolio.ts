@@ -159,7 +159,7 @@ export const portfolio = {
     },
   ],
   aiRecommendations: {
-    updated: '2026-12-22',
+    updated: '2026-12-23',
     tiers: [
       {
         id: 'small',
@@ -379,15 +379,15 @@ export const portfolio = {
       {
         model: 'Opus 5.6',
         note: {
-          en: 'Opus also coordinates my agents and reviews Gemini PRs. Large migrations get a deadline and a test at each milestone. I switch to Extra High when there is a lot to check.',
-          de: 'Opus koordiniert auch meine Agenten und prüft PRs von Gemini. Große Migrationen bekommen eine Frist und einen Test pro Etappe. Sind viele Checks nötig, wechsle ich auf Extra High.',
+          en: 'Opus also builds pages with scroll effects, coordinates my agents and reviews Gemini PRs. Large migrations get a deadline and a test at each milestone. I switch to Extra High when there is a lot to check.',
+          de: 'Opus baut auch Seiten mit Scroll-Effekten, koordiniert meine Agenten und prüft PRs von Gemini. Große Migrationen bekommen eine Frist und einen Test pro Etappe. Sind viele Checks nötig, wechsle ich auf Extra High.',
         },
       },
       {
         model: 'GPT-6.3 Astra',
         note: {
-          en: 'Astra also operates the browser and reviews Claude PRs when Neon is unavailable. To monitor a render queue for an hour, for example, I plan on High and switch to Persistent.',
-          de: 'Astra bedient auch den Browser und prüft PRs von Claude, wenn Neon ausfällt. Soll Astra etwa eine Stunde lang Renderjobs überwachen, plane ich auf High und wechsle dann zu Persistent.',
+          en: 'Astra also handles small, urgent edits, operates the browser and reviews Claude PRs when Neon is unavailable. To monitor a render queue for an hour, for example, I plan on High and switch to Persistent.',
+          de: 'Astra übernimmt auch kleine, eilige Änderungen, bedient den Browser und prüft PRs von Claude, wenn Neon ausfällt. Soll Astra etwa eine Stunde lang Renderjobs überwachen, plane ich auf High und wechsle dann zu Persistent.',
         },
       },
       {
