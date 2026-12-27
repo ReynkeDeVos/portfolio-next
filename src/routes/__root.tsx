@@ -16,7 +16,7 @@ import { localeFromPathname, localeScript } from '@/lib/locale';
 import { sectionScript, sectionStyles } from '@/lib/section';
 import { themeScript, themeStyles } from '@/lib/theme';
 
-import appCss from '../styles.css?url';
+import '../styles.css';
 
 const prePaintScripts = [
   localeScript,
@@ -50,7 +50,6 @@ const Route = createRootRoute({
         crossOrigin: 'anonymous' as const,
       })),
       { rel: 'icon', href: favicon, type: 'image/svg+xml' },
-      { rel: 'stylesheet', href: appCss },
     ],
   }),
   component: Root,
