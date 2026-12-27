@@ -55,7 +55,7 @@ function EngineNote({ locale }: { locale: Locale }) {
           focusOpenSection();
         }}
       >
-        <X aria-hidden />
+        <X aria-hidden className='size-4' />
       </Button>
     </aside>
   );

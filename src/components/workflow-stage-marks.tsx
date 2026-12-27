@@ -1,4 +1,4 @@
-import { cn } from 'cn';
+import { clsx as cn } from 'cn/lite';
 import { Compass, Rocket, ShieldCheck, Terminal } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import type { CSSProperties, ReactNode } from 'react';
