@@ -659,9 +659,10 @@
 }
 
 /* Subtle relay signal passing down the Workflow pipeline connectors, plus
-   distinct slow-paced glyphs on active high-attention quality gates. On SVG
-   elements only `transform` runs on the compositor; `scale` and `translate`
-   would keep the main thread busy with every frame. */
+   distinct slow-paced glyphs on active high-attention quality gates. They use
+   `transform` because Chromium can't composite the separate `scale` and
+   `translate` properties on SVG elements, which would keep the main thread
+   busy with every frame. */
 .workflow-rail-pulse {
   animation: workflow-rail-pulse 3.6s ease-in-out infinite;
 }
