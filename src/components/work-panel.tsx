@@ -1,4 +1,4 @@
-import { cn } from 'cn';
+import { clsx as cn } from 'cn/lite';
 import { ChevronDown, CodeXml } from 'lucide-react';
 
 import { contentFor } from '@/content/content';

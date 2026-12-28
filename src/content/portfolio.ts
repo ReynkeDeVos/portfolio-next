@@ -489,8 +489,8 @@ export const portfolio = {
         topic: { en: 'Components', de: 'Komponenten' },
         technologies: ['shadcn/ui', 'Tailwind CSS 4', 'cn', '@shadcn/lint', 'Lucide'],
         description: {
-          en: 'Components live directly in the repo instead of behind a black box. cn replaces clsx + tailwind-merge, and @shadcn/lint catches raw colors and off-token values.',
-          de: 'Komponenten liegen direkt im Repository statt in einer Blackbox. cn ersetzt clsx + tailwind-merge, und @shadcn/lint meldet feste Farben oder Werte außerhalb der Tokens.',
+          en: 'Components live directly in the repo instead of behind a black box. cn/lite joins class names without tailwind-merge, and @shadcn/lint catches raw colors and off-token values.',
+          de: 'Komponenten liegen direkt im Repository statt in einer Blackbox. cn/lite fügt Klassen ohne tailwind-merge zusammen, und @shadcn/lint meldet feste Farben oder Werte außerhalb der Tokens.',
         },
       },
       {

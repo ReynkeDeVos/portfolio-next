@@ -1,4 +1,4 @@
-import { cn } from 'cn';
+import { clsx as cn } from 'cn/lite';
 import { useState } from 'react';
 import type { CSSProperties, MouseEventHandler, ReactNode } from 'react';
 
@@ -6,10 +6,10 @@ import { Button } from '@/components/ui/button';
 import { segmentPillSlot } from '@/lib/theme';
 
 const segmentGroupClass =
-  'bg-surface-container-high relative isolate grid auto-cols-fr grid-flow-col gap-0.5 overflow-hidden rounded-full p-1';
+  'relative isolate grid auto-cols-fr grid-flow-col gap-0.5 overflow-hidden rounded-full p-1';
 
 const surfaceVariants = {
-  default: '',
+  default: 'bg-surface-container-high',
   // Floating phone toolbar: vibrant primary container with presence motion.
   floating:
     'bg-primary-container duration-spatial-fast ease-spatial-fast data-[shown=false]:ease-emphasized transition-presence data-[shown=false]:duration-spatial-fast-exit h-12 origin-bottom data-[shown=false]:pointer-events-none data-[shown=false]:translate-y-4 data-[shown=false]:scale-90 data-[shown=false]:opacity-0',
