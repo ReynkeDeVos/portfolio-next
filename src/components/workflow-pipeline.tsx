@@ -106,17 +106,6 @@ function WorkflowPipeline({ locale }: { locale: Locale }) {
 
   const [selectedId, setSelectedId] = useState<WorkflowTierId>(() => selectedTierId ?? initialTier);
 
-  const activeIndex = Math.max(
-    0,
-    tiers.findIndex((tier) => tier.id === selectedId),
-  );
-
-  const activeTier = tiers[activeIndex];
-
-  if (!activeTier) {
-    return null;
-  }
-
   const slots = groupStagesBySlot(tiers);
 
   return (
@@ -135,13 +124,13 @@ function WorkflowPipeline({ locale }: { locale: Locale }) {
         <SegmentedGroup
           as='fieldset'
           label={t.tierLabel}
-          index={activeIndex}
+          index={tiers.findIndex((tier) => tier.id === selectedId)}
           className='w-full sm:w-88'
         >
           {tiers.map((tier) => (
             <SegmentedOption
               key={tier.id}
-              pressed={tier.id === activeTier.id}
+              pressed={tier.id === selectedId}
               onClick={() => {
                 selectedTierId = tier.id;
                 setSelectedId(tier.id);
@@ -154,7 +143,7 @@ function WorkflowPipeline({ locale }: { locale: Locale }) {
 
         <div className='grid justify-items-start sm:justify-items-end'>
           {tiers.map((tier) => (
-            <StackedSlot key={tier.id} active={tier.id === activeTier.id}>
+            <StackedSlot key={tier.id} active={tier.id === selectedId}>
               <p className='type-label-md text-on-surface-variant sm:text-right'>{tier.scope}</p>
             </StackedSlot>
           ))}
@@ -168,7 +157,7 @@ function WorkflowPipeline({ locale }: { locale: Locale }) {
             slot={slot}
             stepIndex={index}
             hasNext={index < slots.length - 1}
-            activeTierId={activeTier.id}
+            activeTierId={selectedId}
           />
         ))}
       </ol>
@@ -176,7 +165,7 @@ function WorkflowPipeline({ locale }: { locale: Locale }) {
       <div className='border-outline-variant grid border-t'>
         <p className='sr-only'>{t.toolsLabel}</p>
         {tiers.map((tier) => (
-          <StackedSlot key={tier.id} active={tier.id === activeTier.id}>
+          <StackedSlot key={tier.id} active={tier.id === selectedId}>
             <LinkChips links={tier.links} locale={locale} />
           </StackedSlot>
         ))}

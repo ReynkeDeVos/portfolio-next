@@ -131,7 +131,7 @@ function roundedRectPoint(angle: number, width: number, height: number, radius: 
   const cx = Math.sign(x) * (halfWidth - radius);
   const cy = Math.sign(y) * (halfHeight - radius);
   const along = cos * cx + sin * cy;
-  const reach = along + Math.sqrt(Math.max(0, along ** 2 - (cx ** 2 + cy ** 2 - radius ** 2)));
+  const reach = along + Math.sqrt(along ** 2 - (cx ** 2 + cy ** 2 - radius ** 2));
 
   return [reach * cos, reach * sin] as const;
 }
@@ -139,11 +139,6 @@ function roundedRectPoint(angle: number, width: number, height: number, radius: 
 // Clip frames from the Portrait's cookie to a rounded dialog box, turning one
 // lobe while flattening the lobes so the stretching shape never wobbles.
 function morphFrames(width: number, height: number, radius: number) {
-  if (width <= 0 || height <= 0) {
-    return [];
-  }
-
-  const clampedRadius = Math.min(radius, width / 2, height / 2);
   // Forty points per lobe keep the dialog's corners round.
   const points = cookieLobes * 40;
   const steps = 8;
@@ -158,7 +153,7 @@ function morphFrames(width: number, height: number, radius: number) {
     const list = Array.from({ length: points }, (__, index) => {
       const angle = (index / points) * Math.PI * 2;
       const cookie = 50 * cookieReach(angle - turn, 1 - progress);
-      const [x, y] = roundedRectPoint(angle, width, height, clampedRadius);
+      const [x, y] = roundedRectPoint(angle, width, height, radius);
 
       return `${blend(cookie * Math.cos(angle), (x / width) * 100)}% ${blend(cookie * Math.sin(angle), (y / height) * 100)}%`;
     });

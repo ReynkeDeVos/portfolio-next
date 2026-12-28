@@ -25,13 +25,6 @@
   }
 }
 
-/* The hint fades and rises together with the frame zoom. */
-@utility transition-portrait-hint {
-  transition-property: opacity, translate, scale;
-  transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
-  transition-duration: var(--tw-duration, var(--default-transition-duration));
-}
-
 /*
  * Touch screens have no hover to reveal the hint, so it peeks once a moment
  * after the page appears and settles back into the rim. Only the start is

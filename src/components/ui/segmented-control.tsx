@@ -101,7 +101,7 @@ function SegmentedOption({
   vibrant?: boolean;
   icon?: boolean;
   pressed?: boolean;
-  current?: 'page' | 'true';
+  current?: 'true';
   label?: string;
   title?: string;
   themeOption?: string;

@@ -103,10 +103,6 @@ async function morphPortrait(open: boolean, viewer: HTMLDialogElement, update: (
         const radius = Number.parseFloat(getComputedStyle(viewer).borderTopLeftRadius);
         const frames = morphFrames(panel.width, panel.height, radius);
 
-        if (frames.length === 0) {
-          return;
-        }
-
         root.animate(open ? frames : frames.toReversed(), {
           duration,
           delay,
@@ -184,7 +180,7 @@ function Portrait({ locale }: { locale: Locale }) {
           <svg
             aria-hidden
             viewBox='0 0 100 100'
-            className='portrait-hint-peek ease-effects-fast group-hover:ease-spatial group-focus-visible:ease-spatial type-portrait-hint transition-portrait-hint absolute inset-0 size-full translate-y-[15%] font-medium opacity-0 duration-150 group-hover:translate-y-0 group-hover:scale-[1.08] group-hover:opacity-100 group-hover:duration-350 group-focus-visible:translate-y-0 group-focus-visible:scale-[1.08] group-focus-visible:opacity-100 group-focus-visible:duration-350'
+            className='portrait-hint-peek ease-effects-fast group-hover:ease-spatial group-focus-visible:ease-spatial type-portrait-hint transition-presence absolute inset-0 size-full translate-y-[15%] font-medium opacity-0 duration-150 group-hover:translate-y-0 group-hover:scale-[1.08] group-hover:opacity-100 group-hover:duration-350 group-focus-visible:translate-y-0 group-focus-visible:scale-[1.08] group-focus-visible:opacity-100 group-focus-visible:duration-350'
           >
             <path
               id='portrait-hint'

@@ -43,10 +43,6 @@ function parseCssDurationMs(value: string) {
   // oxlint-disable-next-line unicorn/prefer-number-coercion
   const amount = Number.parseFloat(trimmed);
 
-  if (!Number.isFinite(amount)) {
-    return 0;
-  }
-
   return trimmed.endsWith('ms') ? amount : amount * 1000;
 }
 
@@ -96,4 +92,4 @@ async function runClipTransition(
   options.animate({ root, tokens, easing });
 }
 
-export { parseCssDurationMs, runClipTransition, startViewTransition };
+export { parseCssDurationMs, runClipTransition };

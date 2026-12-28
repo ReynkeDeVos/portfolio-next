@@ -42,15 +42,7 @@ const specRows = [
 
 // Stacks per-tier variants in one grid cell so switching tiers never shifts
 // height, while keeping inactive variants hidden and inert for assistive tech.
-function StackedSlot({
-  active,
-  className,
-  children,
-}: {
-  active: boolean;
-  className?: string;
-  children: ReactNode;
-}) {
+function StackedSlot({ active, children }: { active: boolean; children: ReactNode }) {
   return (
     <div
       aria-hidden={!active || undefined}
@@ -58,7 +50,6 @@ function StackedSlot({
       className={cn(
         'col-start-1 row-start-1',
         !active && 'pointer-events-none invisible select-none',
-        className,
       )}
     >
       {children}
