@@ -44,11 +44,9 @@ const specRows = [
 // height, while keeping inactive variants hidden and inert for assistive tech.
 function StackedSlot({
   active,
-  className,
   children,
 }: {
   active: boolean;
-  className?: string;
   children: ReactNode;
 }) {
   return (
@@ -58,7 +56,6 @@ function StackedSlot({
       className={cn(
         'col-start-1 row-start-1',
         !active && 'pointer-events-none invisible select-none',
-        className,
       )}
     >
       {children}

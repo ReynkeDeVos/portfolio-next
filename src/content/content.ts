@@ -150,4 +150,4 @@ function contentFor(locale: Locale) {
 
 export { contentFor, resolve };
 
-export type { LocalizedContent, SelectedProject };
+export type { SelectedProject };

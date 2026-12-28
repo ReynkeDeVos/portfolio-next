@@ -29,7 +29,6 @@ function SectionToolbar({ locale }: { locale: Locale }) {
     const tabs = document.querySelector(`[data-slot="${tabsListSlot}"]`);
     let lastY = scrollY;
     let up = false;
-    let listening = false;
 
     const update = () => {
       if (Math.abs(scrollY - lastY) > 8) {
@@ -44,25 +43,16 @@ function SectionToolbar({ locale }: { locale: Locale }) {
     };
 
     const detach = () => {
-      if (!listening) {
-        return;
-      }
-
       removeEventListener('scroll', update);
       removeEventListener('resize', update);
-      listening = false;
     };
 
     const sync = () => {
       if (phone.matches) {
-        if (!listening) {
-          lastY = scrollY;
-          up = false;
-          addEventListener('scroll', update, { passive: true });
-          addEventListener('resize', update);
-          listening = true;
-        }
-
+        lastY = scrollY;
+        up = false;
+        addEventListener('scroll', update, { passive: true });
+        addEventListener('resize', update);
         update();
       } else {
         detach();

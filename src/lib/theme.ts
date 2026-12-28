@@ -119,10 +119,6 @@ async function revealTheme(preference: ThemePreference, from: Element) {
       activeTransition = transition;
     },
     animate: ({ root, tokens, easing }) => {
-      if (request !== themeRequest) {
-        return;
-      }
-
       const duration = parseCssDurationMs(
         tokens.getPropertyValue('--transition-duration-spatial-fast'),
       );
@@ -151,5 +147,3 @@ export {
   themeStyles,
   useThemePreference,
 };
-
-export type { ThemePreference };
