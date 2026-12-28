@@ -15,6 +15,8 @@ export default defineConfig({
     tanstackStart({
       router: { codeSplittingOptions: { defaultBehavior: [] } },
       prerender: { enabled: true },
+      // First paint needs the whole stylesheet, so the HTML brings it along.
+      server: { build: { inlineCss: true } },
     }),
     react(),
     redact({ features: { activity: false, fragmentRefs: false, portal: false } }),
