@@ -256,8 +256,8 @@
   }
 }
 
-/* Floating surfaces appear and leave by moving, growing and fading; their
-   colors never transition. */
+/* Floating surfaces and the Portrait hint appear and leave by moving, growing
+   and fading; their colors never transition. */
 @utility transition-presence {
   transition-property: opacity, translate, scale;
 }
