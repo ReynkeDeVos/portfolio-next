@@ -21,7 +21,7 @@ const clipId = 'portrait-cookie';
 // moves it back to the centre.
 const clipPath = cookiePath(0.5);
 
-// shortcut: Redact 0.2 writes clipPathUnits as clip-path-units, which clips
+// shortcut: Redact writes clipPathUnits as clip-path-units, which clips
 // the photo away, so the clip goes in as markup; return it to JSX once Redact
 // maps SVG attribute names the way React does.
 const clipMarkup = `<clipPath id="${clipId}" clipPathUnits="objectBoundingBox"><path d="${clipPath}" class="ease-spatial [translate:0.5px_0.5px] rotate-(--portrait-angle) transition-transform duration-350 group-hover:scale-[1.08] group-focus-visible:scale-[1.08]" /></clipPath>`;
@@ -194,7 +194,7 @@ function Portrait({ locale }: { locale: Locale }) {
             <text
               textLength={`${hintEm[locale]}em`}
               lengthAdjust='spacing'
-              // CSS, since Redact 0.2 drops the hyphen these attributes need.
+              // CSS, since Redact drops the hyphen these attributes need.
               className='fill-on-primary-container [dominant-baseline:middle] [text-anchor:middle]'
             >
               <textPath href='#portrait-hint' startOffset='50%'>
