@@ -15,6 +15,9 @@ import { Slot } from 'radix-ui';
 const base =
   "relative isolate inline-flex shrink-0 cursor-pointer items-center justify-center font-medium whitespace-nowrap type-label-lg transition-[border-radius] duration-pill ease-spatial-fast select-none active:rounded-sm active:duration-150 before:pointer-events-none before:absolute before:inset-0 before:rounded-inherit before:bg-current before:opacity-0 before:transition-opacity before:duration-150 before:ease-effects-fast hover:before:opacity-8 focus-visible:before:opacity-10 active:before:opacity-10 after:absolute after:top-1/2 after:left-1/2 after:size-full after:-translate-1/2 pointer-coarse:after:min-h-12 pointer-coarse:after:min-w-12 [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4.5";
 
+// Class names are only joined, not merged: where a variant and a size or the
+// base set the same property, the later one in Tailwind's output wins, here the
+// chip's smaller corners.
 const variants = {
   filled: 'bg-primary text-on-primary',
   tonal: 'bg-secondary-container text-on-secondary-container',
@@ -41,8 +44,9 @@ const variants = {
 const sizes = {
   default:
     'h-10 gap-2 rounded-lg-inc px-5 has-[>svg:not(:not(.sr-only)~*)]:ps-4 has-[>svg:last-child]:pe-4',
-  sm: 'h-8 gap-1.5 px-3.5 has-[>svg:not(:not(.sr-only)~*)]:ps-3 has-[>svg:last-child]:pe-3',
+  sm: 'h-8 gap-1.5 rounded-lg px-3.5 has-[>svg:not(:not(.sr-only)~*)]:ps-3 has-[>svg:last-child]:pe-3',
   icon: 'size-10 rounded-lg-inc',
+  // Its icon sets its own size-4, below the base's 18px.
   'icon-sm': 'size-8 rounded-lg',
   segment: 'h-10 gap-2 rounded-lg-inc px-2.5 sm:px-3.5 pointer-coarse:px-2',
   'icon-segment': 'size-10 rounded-lg-inc pointer-coarse:w-12',
