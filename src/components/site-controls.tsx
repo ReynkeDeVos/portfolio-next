@@ -54,7 +54,11 @@ function SiteControls({ locale }: { locale: Locale }) {
               lang={target}
               aria-current={target === locale ? 'page' : undefined}
               onClick={() => {
-                leftLocale = locale;
+                // The open Locale's own link remounts nothing that would clear it.
+                if (target !== locale) {
+                  leftLocale = locale;
+                }
+
                 rememberLocale(target);
               }}
             >
